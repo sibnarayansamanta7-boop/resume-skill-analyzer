@@ -1,0 +1,16 @@
+Data Scientist - Product Analytics
+
+We are looking for a Data Scientist to join our analytics and modeling team.
+
+Responsibilities:
+- Build and evaluate predictive machine learning models in Python using Pandas, NumPy, and Scikit-learn.
+- Write complex SQL queries on PostgreSQL and Google BigQuery to clean data and track key product metrics.
+- Design and analyze A/B Testing experiments and statistical hypothesis tests with product managers.
+- Build interactive dashboards in Tableau or Power BI and present insights clearly to stakeholders.
+- Track experiments with MLflow and collaborate via Git and Docker.
+
+Requirements:
+- Strong proficiency in Python, SQL, and Machine Learning.
+- Hands-on experience with PyTorch or XGBoost, Feature Engineering, and Exploratory Data Analysis.
+- Familiarity with AWS, PySpark, and Data Visualization best practices.
+- Strong communication and analytical thinking skills.
